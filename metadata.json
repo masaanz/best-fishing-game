@@ -1,0 +1,6 @@
+{
+  "name": "Brine & Bobber",
+  "description": "A storybook hand-inked coastal fishing game featuring readable fish behaviors, shifting tides and weather, 42 coastal species across 6 waters, and daily harbor bounties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
